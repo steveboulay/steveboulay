@@ -15,7 +15,7 @@ Chez LOGOS, éditeur d'un logiciel de radiologie utilisé par 6 groupes d'imager
 - un outil de planification pour groupes de radiologues, du cahier des charges au déploiement ;
 - un macro-langage (DSL) intégré au moteur en C, avec lequel les utilisateurs écrivent eux-mêmes leurs règles ;
 - un ordonnanceur de tâches en C, paramétré par un fichier INI, qui gère les flux HL7 et l'envoi des convocations par mail ;
-- la gestion des serveurs de développement, de recette et de production, la production étant chez un hébergeur agréé santé.
+- la gestion des serveurs de développement, de recette et de production, la production étant chez un hébergeur agréé santé, avec des scripts shell de sauvegarde automatique et de préparation des livraisons.
 
 ## Ce que vous trouverez ici
 
@@ -35,7 +35,7 @@ Je code avec l'IA (Claude Code). Chaque projet a un journal, NOTES-IA.md, qui d�
 - **Backend :** PHP 8, Symfony 6.4, API Platform, Symfony Messenger, JWT, C, C++
 - **Frontend :** TypeScript, JavaScript, Angular 17, RxJS
 - **Données :** PostgreSQL, MySQL, Redis
-- **DevOps :** Docker, Docker Compose, Nginx, Apache, Linux
+- **DevOps :** Docker, Docker Compose, Nginx, Apache, Linux, scripts shell
 - **Tests et CI :** Git, PHPUnit, PHPStan, pytest, Vitest, GitHub Actions, GitLab CI
 - **En apprentissage :** Python, Django, React, Sylius 2
 - **Santé :** HL7, DICOM
